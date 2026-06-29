@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog Platform</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>📝 Blog Platform</h1>
+</header>
+
+<div class="container">
+
+    <div class="blog-form">
+
+        <h2>Create Blog</h2>
+
+        <input type="text" id="title" placeholder="Enter Blog Title">
+
+        <textarea id="content" rows="6" placeholder="Write your blog..."></textarea>
+
+        <button onclick="addPost()">Publish Blog</button>
+
+    </div>
+
+    <hr>
+
+    <h2>All Blogs</h2>
+
+    <div id="posts"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
